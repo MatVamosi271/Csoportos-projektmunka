@@ -1,29 +1,30 @@
-.tet {
+body {
     background-color: #E8DCC0;
     color: #29251F;
     font-family: "Courier New", Courier, monospace;
 }
 
-.tet h1 {
+h1 {
     text-align: center;
     font-size: 40pt;
 }
 
-.tet h2 {
+h2 {
     font-size: 25pt;
 }
 
-.tet p {
+p {
     text-align: justify;
     font-size: 12pt;
+    margin-bottom: 40px;
 }
 
-.tetkiemelt {
+.kiemelt {
     font-weight: bold;
     text-decoration: underline;
 }
 
-.tet div {
+div {
     border: #29251F solid 3px;
     padding: 3px;
     height: 300px;
@@ -33,18 +34,14 @@
     margin-bottom: 5px;
 }
 
-.tet div img {
+div img {
     height: 250px;
 }
 
-.tetfloat-right {
+.float-right {
     float: right;
 }
 
-.tetstopfloat {
+.stopfloat {
     float: none;
-}
-
-.tet p {
-    margin-bottom: 40px;
 }
