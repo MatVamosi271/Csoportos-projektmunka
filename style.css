@@ -45,3 +45,26 @@ div img {
 .stopfloat {
     float: none;
 }
+
+table {
+    border-collapse: collapse;
+    text-align: center;
+    border: #29251F 3px solid;
+    margin: auto;
+}
+
+th, td {
+    border: #29251F 1px solid;
+    padding: 8px;
+    font-size: x-large;
+}
+
+.negativ {
+    font-weight: bold;
+    color: red;
+}
+
+.pozitiv {
+    font-weight: bold;
+    color: green;
+}
