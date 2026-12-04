@@ -45,3 +45,9 @@ div img {
 .stopfloat {
     float: none;
 }
+
+#kocsma {
+    float: right;
+    height: 300px;
+    width: 400px;
+}
