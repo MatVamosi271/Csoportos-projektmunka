@@ -41,6 +41,10 @@ div {
     margin-bottom: 5px;
 }
 
+div p {
+    text-align: center;
+}
+
 div img {
     height: 250px;
     width: auto;
@@ -90,9 +94,17 @@ th, td {
     width: 553px;
     height: 430px;
 }
+
 #tet-cimer {
     display: block;
     margin: 0 auto;
     width: 200px;
+    height: auto;
+}
+
+.tet-terkep {
+    display: block;
+    margin: 0 auto;
+    width: 600px;
     height: auto;
 }
