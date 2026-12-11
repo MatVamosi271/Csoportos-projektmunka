@@ -13,6 +13,14 @@ h2 {
     font-size: 25pt;
 }
 
+h3 {
+    font-size: 20pt;
+}
+
+h4 {
+    font-size: 15pt;
+}
+
 p {
     text-align: justify;
     font-size: 12pt;
@@ -27,7 +35,6 @@ p {
 div {
     border: #29251F solid 3px;
     padding: 3px;
-    height: 300px;
     background-color: white;
     margin-top: 1px;
     margin-left: 12px;
@@ -36,6 +43,9 @@ div {
 
 div img {
     height: 250px;
+    width: auto;
+    display: block;
+    margin: auto;
 }
 
 .float-right {
@@ -79,4 +89,10 @@ th, td {
     float: right;
     width: 553px;
     height: 430px;
+}
+#tet-cimer {
+    display: block;
+    margin: 0 auto;
+    width: 200px;
+    height: auto;
 }
